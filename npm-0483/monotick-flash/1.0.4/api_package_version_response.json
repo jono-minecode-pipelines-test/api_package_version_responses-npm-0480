@@ -1,0 +1,86 @@
+{
+    "name": "monotick-flash",
+    "version": "1.0.4",
+    "keywords": [
+        "monotick",
+        "esp32",
+        "flash",
+        "factory",
+        "iot"
+    ],
+    "author": {
+        "name": "Monotick Factory"
+    },
+    "license": "MIT",
+    "_id": "monotick-flash@1.0.4",
+    "maintainers": [
+        {
+            "name": "howard-lim",
+            "email": "nsquare.recruit@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/Howard-Hyoseob-Lim/MonoTickTracker#readme",
+    "bugs": {
+        "url": "https://github.com/Howard-Hyoseob-Lim/MonoTickTracker/issues"
+    },
+    "bin": {
+        "monotick-flash": "dist/index.js"
+    },
+    "dist": {
+        "shasum": "6af9837ddeb951b6463e764a6b2bc1c5171eace1",
+        "tarball": "https://registry.npmjs.org/monotick-flash/-/monotick-flash-1.0.4.tgz",
+        "fileCount": 14,
+        "integrity": "sha512-wfM/KQwiXihrxPLKVnTB/MBBYeXpPGIK39ErbrzfFR9Z8h1jEwQ30FxCn7GY26LjdAcaOiPyKpCca/ECz2liPg==",
+        "signatures": [
+            {
+                "sig": "MEQCICRVeOINkSM82+2xiXQ/UUSA1wF6LN5d5hV+RzjPRiVAAiAnV8wDVZjIONUgno2cdH5qPtpQ5wlkl1TYfYSdTC+1+g==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 33403
+    },
+    "main": "./dist/index.js",
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "gitHead": "0489efe563234f68c51a46d1607abd1cc134e2d1",
+    "scripts": {
+        "dev": "tsx src/index.ts",
+        "test": "tsx src/index.ts --help",
+        "build": "tsc && chmod +x dist/index.js"
+    },
+    "_npmUser": {
+        "name": "howard-lim",
+        "email": "nsquare.recruit@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/Howard-Hyoseob-Lim/MonoTickTracker.git",
+        "type": "git",
+        "directory": "monotick-flash"
+    },
+    "_npmVersion": "10.8.2",
+    "description": "Factory flasher CLI for Monotick ESP32 devices",
+    "directories": {},
+    "_nodeVersion": "20.19.3",
+    "dependencies": {
+        "ora": "^8.0.1",
+        "axios": "^1.7.0",
+        "chalk": "^5.3.0",
+        "commander": "^12.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "tsx": "^4.19.0",
+        "typescript": "^5.6.0",
+        "@types/node": "^20.16.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/monotick-flash_1.0.4_1753101935142_0.3234889373380134",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

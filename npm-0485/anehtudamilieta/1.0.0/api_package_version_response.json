@@ -1,0 +1,41 @@
+{
+    "dependencies": {
+        "alfazl": "^1.1.4"
+    },
+    "name": "anehtudamilieta",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {},
+    "_id": "anehtudamilieta@1.0.0",
+    "gitHead": "c6b916cfbdb0d00ac082659f184a0f03dc1bf118",
+    "_nodeVersion": "20.13.1",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-UUS+NsBo9XvR1MIxAdWHF60xpyA16ln2FSnUqSs5lKSPh2X5M9EVizxfDHcgDQSQtui6EqUurk8D61E8p7GZOA==",
+        "shasum": "18cc282c1a0b529c68c8455d1ccb7b242133d567",
+        "tarball": "https://registry.npmjs.org/anehtudamilieta/-/anehtudamilieta-1.0.0.tgz",
+        "fileCount": 15,
+        "unpackedSize": 210816,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC0HiyRzv2nVnA0pHeiXNpG7fL8NsS7Yl9qqHO2faia7gIhAMDyu0crgebEAKvmjIjomIhFYB/VL7zRjs1hIhG7ck1N"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ezel08",
+        "email": "dabyhari10@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/anehtudamilieta_1.0.0_1719753051207_0.030532993986477575"
+    },
+    "_hasShrinkwrap": false
+}
